@@ -6,7 +6,6 @@ long work days, with nothing loud, neon or flashing.
 
 - **One solid border.** Sand for the focused window, quiet slate for the rest.
   No gradient, no colour cycling, no turning border.
-- **No workspace animation.** Workspaces switch instantly.
 - **Still wallpapers, no loops.** Three minimal, light paintings at 5120×2880,
   each with a 4K intro where the painting blooms onto wet paper as the fog
   drifts off, then rests on the still.
@@ -40,15 +39,10 @@ rm -rf ~/.config/omarchy/themes/slatefog/.git
 omarchy theme set slatefog
 ```
 
-The single-colour border and the instant workspace switch live in
-`hyprland.lua`. Omarchy drops a theme's Lua when the theme is installed with
-`omarchy theme install <git url>`, so install it as above.
-
 ## Notes
 
 - An intro plays at login, when you switch to Slate Fog, and when you pick one
   of its backgrounds. `omarchy theme bg intro toggle` turns intros off.
-- Needs Hyprland 0.57 or newer for the Lua config.
 
 ## License
 
