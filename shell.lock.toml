@@ -1,0 +1,12 @@
+# Slate Fog: a misted slate card that warms to sand as you type.
+background       = "#252b35"
+background-alpha = 0.8
+text             = "#eaeef3"
+placeholder      = "#8d97a6"
+text-error       = "#f0b7b0"
+border           = "#4a5464"
+border-active    = "#dcbb8e"
+border-error     = "#f0b7b0"
+border-alpha     = 1.0
+selection        = "#dcbb8e"
+selection-alpha  = 0.35

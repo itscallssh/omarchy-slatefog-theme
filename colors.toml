@@ -1,0 +1,37 @@
+# Slate Fog: a calm everyday theme of misty slate-blue landscapes.
+# Soft slate surfaces, clear fog-white text and one warm sand accent.
+mode = "dark"
+
+accent = "#dcbb8e"
+selection = "#3d4655"
+muted = "#8d97a6"
+
+background = "#2b323d"
+dark_background = "#252b35"
+darker_background = "#1f242c"
+lighter_background = "#343c48"
+
+foreground = "#dfe4eb"
+dark_foreground = "#b3bcc8"
+light_foreground = "#eaeef3"
+bright_foreground = "#f5f7fa"
+
+red = "#e39a92"
+yellow = "#e2c48f"
+orange = "#dba882"
+green = "#b4c6a2"
+cyan = "#9cc8cc"
+blue = "#9bb6d8"
+magenta = "#c2aad4"
+brown = "#c4a48a"
+
+bright_red = "#f0b7b0"
+bright_yellow = "#eed8ae"
+bright_green = "#cad8bb"
+bright_cyan = "#bbdadd"
+bright_blue = "#bccde5"
+bright_magenta = "#d6c5e2"
+
+# One solid colour: warm sand for the focused window, quiet slate for the rest.
+hyprland_active_border = "rgba(dcbb8eff)"
+hyprland_inactive_border = "rgba(4a5464aa)"

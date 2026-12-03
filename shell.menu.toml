@@ -1,0 +1,13 @@
+# Slate Fog: a slate card with one sand edge.
+background                = "#2b323d"
+background-alpha          = 1.0
+text                      = "#dfe4eb"
+border                    = "#dcbb8e"
+border-alpha              = 1.0
+scrim                     = "#1f242c"
+scrim-alpha               = 0.45
+selected-background       = "#dcbb8e"
+selected-background-alpha = 0.16
+selected-text             = "#eed8ae"
+selected-border           = "#dcbb8e"
+selected-border-alpha     = 0.6
